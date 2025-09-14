@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sevza Trader & Distributor — Sajawal Hussain</title>
+  <style>
+    :root{
+      --red:#c8102e; /* rich red */
+      --yellow:#ffd400; /* bright yellow */
+      --bg:#fff8e6;
+      --card:#fffdf8;
+      --muted:#555;
+      --accent:#f4c242;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#fff);color:#222}
+    header{background:linear-gradient(90deg,var(--red),var(--yellow));color:#111;padding:28px 18px}
+    .container{max-width:1100px;margin:0 auto;padding:22px}
+    .brand{display:flex;align-items:center;gap:18px}
+    .logo{
+      width:84px;height:84px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;color:#111;background:radial-gradient(circle at 30% 30%,#fff6d0,rgba(255,255,255,0));box-shadow:0 6px 18px rgba(0,0,0,0.12)
+    }
+    h1{margin:0;font-size:28px}
+    .tag{margin-top:6px;color:#2b2b2b;font-weight:600}
+
+    main{padding:28px 18px}
+    .hero{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+    .hero-left{flex:1;min-width:260px}
+    .hero-right{width:320px;min-width:240px}
+    .hero p{line-height:1.5;color:var(--muted)}
+
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.06)}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:18px}
+    .product{padding:14px;border-radius:10px;border:1px solid rgba(0,0,0,0.04);text-align:center}
+    .product img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    .product h4{margin:10px 0 6px}
+    .contact{display:flex;gap:14px;align-items:center;margin-top:14px}
+    .phone{background:linear-gradient(180deg,var(--yellow),#ffd980);padding:10px 14px;border-radius:8px;font-weight:700}
+    .address{font-size:14px;color:var(--muted)}
+
+    footer{padding:18px;text-align:center;color:#333;background:linear-gradient(90deg,rgba(200,16,46,0.06),rgba(255,212,0,0.03));margin-top:26px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600}
+
+    @media (max-width:720px){
+      .hero{flex-direction:column}
+      .hero-right{width:100%}
+      .logo{width:64px;height:64px;font-size:18px}
+      h1{font-size:22px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">ST</div>
+        <div>
+          <h1>Sevza Trader & Distributor</h1>
+          <div class="tag">Owner / Distributor: Sajawal Hussain</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <div class="card">
+          <h2 style="margin-top:0">Fresh Juices & Bottled Drinks</h2>
+          <p>Sevza Trader & Distributor supplies a wide range of juices and bottled beverages (Shezan products) to retailers, shops, and events. We focus on fast delivery, fresh stock, and friendly service.</p>
+          <div class="products">
+            <div class="product">
+              <img src="https://lahorebasket.com/cdn/shop/files/shezan-apple-fruit-drink-250-ml-253970.jpg?v=1737619760Shezan+Juice" alt="Shezan Juice">
+              <h4>Shezan Juice</h4>
+              <div>500ml / 1L available</div>
+            </div>
+            <div class="product">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTizhd9nI8L-Le8j3W_fY8Ws2cNVZYgzrxc3BmvgfCoIx34rPmiZiRQHzWBwaqqIrJSDmw&usqp=CAU"Bottled Drink">
+              <h4>Bottled Drinks</h4>
+              <div>Carbonated & non-carbonated</div>
+            </div>
+            <div class="product">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0ryHJ0IaEwmCFYPx5GbXmE5PF8XalhGCTwkO_PtXLrLx24jbugE43OQ-RJx5H5KJFu2Y&usqp=CAUAssorted+Flavours" alt="Assorted Flavours">
+              <h4>Assorted Flavours</h4>
+              <div>Mango, Orange, Pineapple & more</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 style="margin:0 0 8px 0">Contact & Address</h3>
+          <div class="contact">
+            <div class="phone">📞 0307-3326133</div>
+            <div class="address">
+              <strong>Address:</strong> Haripur Chowk, near Superior Group of Colleges<br>
+              <strong>City:</strong> (Haripur area)
+            </div>
+          </div>
+          <p style="margin-top:10px;color:var(--muted)">For wholesale inquiries, pricing, or delivery orders call the number above.</p>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="card" style="text-align:center">
+          <h3 style="margin-top:0">Why choose Sevza Trader?</h3>
+          <ul style="text-align:left;line-height:1.6;color:var(--muted)">
+            <li>Reliable distributor of Shezan products</li>
+            <li>Competitive wholesale prices</li>
+            <li>Fast local delivery</li>
+            <li>Fresh stock and proper handling</li>
+          </ul>
+          <a href="tel:+923073326133" class="btn" style="margin-top:12px;display:inline-block">Call Now</a>
+        </div>
+
+        <div class="card" style="margin-top:14px;text-align:center">
+          <h4 style="margin:10px 0">Opening Hours</h4>
+          <div style="color:var(--muted)">Mon - Sat: 9:00 AM — 7:00 PM<br>Sunday: Closed</div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Sevza Trader & Distributor — Sajawal Hussain • Haripur Chowk • Phone: 0307-3326133
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
